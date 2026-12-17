@@ -1,5 +1,7 @@
 # Newest first. `when` is MM.YYYY when the month is known, otherwise YYYY.
 # Keep each item to one short line; link paper names.
+- when: "12.2026"
+  text: "Our trustworthy-agents work on privacy leakage in browser-use agents, [AgentTell](https://arxiv.org/abs/2609.32915), is accepted at ICLR 2027."
 - when: "11.2026"
   text: "Our web agent [WebOperator](https://arxiv.org/abs/2512.12692) is accepted at TMLR."
 - when: "10.2026"
